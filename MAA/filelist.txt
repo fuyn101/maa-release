@@ -2800,6 +2800,15 @@ resource/Arknights-Tile-Pos/act55side_s03#f#-activities-act55side-level_act55sid
 resource/Arknights-Tile-Pos/act55side_s04-activities-act55side-level_act55side_sub-1-4.json
 resource/Arknights-Tile-Pos/act55side_s04#f#-activities-act55side-level_act55side_sub-1-4.json
 resource/Arknights-Tile-Pos/act55side_tr01-activities-act55side-level_act55side_tr01.json
+resource/Arknights-Tile-Pos/act56side_01-activities-act56side-level_act56side_01.json
+resource/Arknights-Tile-Pos/act56side_02-activities-act56side-level_act56side_02.json
+resource/Arknights-Tile-Pos/act56side_03-activities-act56side-level_act56side_03.json
+resource/Arknights-Tile-Pos/act56side_04-activities-act56side-level_act56side_04.json
+resource/Arknights-Tile-Pos/act56side_05-activities-act56side-level_act56side_05.json
+resource/Arknights-Tile-Pos/act56side_06-activities-act56side-level_act56side_06.json
+resource/Arknights-Tile-Pos/act56side_07-activities-act56side-level_act56side_07.json
+resource/Arknights-Tile-Pos/act56side_08-activities-act56side-level_act56side_08.json
+resource/Arknights-Tile-Pos/act56side_tr01-activities-act56side-level_act56side_tr01.json
 resource/Arknights-Tile-Pos/act5bossrush_01-activities-act5bossrush-level_bossrush5_01.json
 resource/Arknights-Tile-Pos/act5bossrush_02-activities-act5bossrush-level_bossrush5_02.json
 resource/Arknights-Tile-Pos/act5bossrush_03-activities-act5bossrush-level_bossrush5_03.json
@@ -6063,6 +6072,7 @@ resource/global/YoStarJP/resource/tasks/Stages/AveMujica.json
 resource/global/YoStarJP/resource/tasks/Stages/base.json
 resource/global/YoStarJP/resource/tasks/Stages/BB.json
 resource/global/YoStarJP/resource/tasks/Stages/BP.json
+resource/global/YoStarJP/resource/tasks/Stages/CF.json
 resource/global/YoStarJP/resource/tasks/Stages/CR.json
 resource/global/YoStarJP/resource/tasks/Stages/CV.json
 resource/global/YoStarJP/resource/tasks/Stages/CW.json
@@ -6541,6 +6551,7 @@ resource/global/YoStarKR/resource/tasks/Stages/AveMujica.json
 resource/global/YoStarKR/resource/tasks/Stages/base.json
 resource/global/YoStarKR/resource/tasks/Stages/BB.json
 resource/global/YoStarKR/resource/tasks/Stages/BP.json
+resource/global/YoStarKR/resource/tasks/Stages/CF.json
 resource/global/YoStarKR/resource/tasks/Stages/CR.json
 resource/global/YoStarKR/resource/tasks/Stages/CV.json
 resource/global/YoStarKR/resource/tasks/Stages/DT.json
@@ -7062,6 +7073,7 @@ resource/roguelike/JieGarden/autopilot/驱虫.json
 resource/roguelike/JieGarden/coppers.json
 resource/roguelike/JieGarden/encounter/default.json
 resource/roguelike/JieGarden/map.json
+resource/roguelike/JieGarden/monthly_squad.json
 resource/roguelike/JieGarden/recruitment.json
 resource/roguelike/JieGarden/shopping.json
 resource/roguelike/Mizuki/autopilot/“命运的宠儿”.json
@@ -7114,6 +7126,7 @@ resource/roguelike/Mizuki/autopilot/领地意识.json
 resource/roguelike/Mizuki/autopilot/饥渴.json
 resource/roguelike/Mizuki/encounter/default.json
 resource/roguelike/Mizuki/encounter/deposit.json
+resource/roguelike/Mizuki/monthly_squad.json
 resource/roguelike/Mizuki/recruitment.json
 resource/roguelike/Mizuki/shopping.json
 resource/roguelike/Phantom/autopilot/“骑士对决”.json
@@ -7165,6 +7178,7 @@ resource/roguelike/Phantom/autopilot/鲍勃酒品.json
 resource/roguelike/Phantom/autopilot/鸭爵的戏剧.json
 resource/roguelike/Phantom/encounter/default.json
 resource/roguelike/Phantom/encounter/deposit.json
+resource/roguelike/Phantom/monthly_squad.json
 resource/roguelike/Phantom/recruitment.json
 resource/roguelike/Phantom/shopping.json
 resource/roguelike/Sami/autopilot/“正义使者”.json
@@ -7227,6 +7241,7 @@ resource/roguelike/Sami/encounter/collapse.json
 resource/roguelike/Sami/encounter/default.json
 resource/roguelike/Sami/encounter/deposit.json
 resource/roguelike/Sami/foldartal.json
+resource/roguelike/Sami/monthly_squad.json
 resource/roguelike/Sami/recruitment.json
 resource/roguelike/Sami/shopping.json
 resource/roguelike/Sarkaz/autopilot/丛林密布.json
@@ -7262,6 +7277,7 @@ resource/roguelike/Sarkaz/autopilot/遮天蔽日.json
 resource/roguelike/Sarkaz/encounter/default.json
 resource/roguelike/Sarkaz/fragments.json
 resource/roguelike/Sarkaz/map.json
+resource/roguelike/Sarkaz/monthly_squad.json
 resource/roguelike/Sarkaz/recruitment.json
 resource/roguelike/Sarkaz/shopping.json
 resource/stages.json
@@ -7685,6 +7701,7 @@ resource/template/avatar/char_4147_mitm.png
 resource/template/avatar/char_4148_philae.png
 resource/template/avatar/char_415_flint.png
 resource/template/avatar/char_4151_tinman.png
+resource/template/avatar/char_4152_morphs.png
 resource/template/avatar/char_4155_talr.png
 resource/template/avatar/char_416_zumama.png
 resource/template/avatar/char_4162_cathy.png
@@ -7748,6 +7765,8 @@ resource/template/avatar/char_4234_pedro.png
 resource/template/avatar/char_4235_thumpy.png
 resource/template/avatar/char_4236_tmslot.png
 resource/template/avatar/char_4237_jcinta.png
+resource/template/avatar/char_4240_roland.png
+resource/template/avatar/char_4241_renatu.png
 resource/template/avatar/char_4244_tocka.png
 resource/template/avatar/char_4245_alga.png
 resource/template/avatar/char_4246_dminon.png
@@ -8427,6 +8446,7 @@ resource/template/infrast/Bskill_tra_spd&dorm2.png
 resource/template/infrast/Bskill_tra_spd&formula1.png
 resource/template/infrast/Bskill_tra_spd&limit_down1.png
 resource/template/infrast/Bskill_tra_spd&limit_down2.png
+resource/template/infrast/Bskill_tra_spd&limit_dream.png
 resource/template/infrast/Bskill_tra_spd&limit_felyne.png
 resource/template/infrast/Bskill_tra_spd&limit1.png
 resource/template/infrast/Bskill_tra_spd&limit2.png
@@ -9031,6 +9051,7 @@ resource/template/items/act52side_token_scope.png
 resource/template/items/act53side_token_photo.png
 resource/template/items/act54side_token_tape.png
 resource/template/items/act55side_token_record.png
+resource/template/items/act56side_token_gift.png
 resource/template/items/act5bossrush_milestone_point.png
 resource/template/items/act5bossrush_token_relic.png
 resource/template/items/act5collection_point_token.png
@@ -10239,8 +10260,11 @@ resource/template/UiTheme/Default/Task-90.png
 resource/template/UiTheme/Default/Task.png
 resource/template/UiTheme/Default/Terminal-90.png
 resource/template/UiTheme/Default/Terminal.png
+resource/template/UiTheme/SwitchTheme/SwitchTheme@CancelThemeChange-v2.png
 resource/template/UiTheme/SwitchTheme/SwitchTheme@CancelThemeChange.png
 resource/template/UiTheme/SwitchTheme/SwitchTheme@ChangeTheme.png
+resource/template/UiTheme/SwitchTheme/SwitchTheme@ChangeThemeSidePanel.png
+resource/template/UiTheme/SwitchTheme/SwitchTheme@ConfirmThemeChange-v2.png
 resource/template/UiTheme/SwitchTheme/SwitchTheme@ConfirmThemeChange.png
 resource/template/UiTheme/SwitchTheme/SwitchTheme@SelectLightTheme.png
 resource/template/UiTheme/SwitchTheme/SwitchTheme@ToggleSettingsMenu-v2.png
